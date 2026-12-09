@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kh. Fahim Faisal | Business Analyst Portfolio</title>
+<meta name="description" content="Kh. Fahim Faisal, Business Analyst in Melbourne. Master of Business Analytics (Deakin) and former Key Account Manager at Alibaba Group (Daraz). Projects in Power BI, Python, SQL and machine learning.">
+<meta name="author" content="Kh. Fahim Faisal">
+<meta property="og:title" content="Kh. Fahim Faisal | Business Analyst Portfolio">
+<meta property="og:description" content="Kh. Fahim Faisal, Business Analyst in Melbourne. Master of Business Analytics (Deakin) and former Key Account Manager at Alibaba Group (Daraz). Projects in Power BI, Python, SQL and machine learning.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/portrait.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm personal site: little on screen at once, details on demand
+   IDEA a product-style portfolio: swipeable card rows like an app store shelf, case studies open as sheets
+   PICTURE the portrait in the hero, then dark navy cards with dimmed screenshots of real project work
+   COLOUR white page, deep teal-navy ink, dark teal cards, one teal #0f8b8d accent
+   TYPE Inter only, 600 for headings
+   LAYOUT laptop: text left, photo right, rows of 3 cards; phone: stacked, one card per swipe */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0f17);--alt:light-dark(#f3f7f8,#101622);--ink:light-dark(#0e2a33,#e8f1f3);--mute:light-dark(#666a70,#9aa1ab);--acc:light-dark(#0f8b8d,#4fc4c6);--rule:light-dark(#e6e7ea,#232a36);--navy:#10252e;--navy2:#163039;--quiet:light-dark(#d9d9d9,#3a3a3a);--pink:var(--acc);--teal:var(--acc)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{letter-spacing:-.025em;line-height:1.1;margin:0;font-weight:600;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,56px)}
+h2{font-size:clamp(26px,3vw,34px)}
+h3{font-size:19px;line-height:1.25}
+p{margin:0 0 12px;max-width:66ch}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.alt{background:var(--alt)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);overflow-x:auto}
+.logo{font-weight:700;font-size:19px;text-decoration:none;margin-right:auto;flex:none}
+.logo b{color:var(--acc)}
+nav a.l{text-decoration:none;font-size:15px;color:var(--mute);flex:none}
+nav a.l:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--ink);text-decoration:none;font-weight:600;font-size:15px;flex:none}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:hover{opacity:.88}
+nav .btn{min-height:38px;padding:0 16px;font-size:14px}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:clamp(28px,6vw,80px);align-items:center}
+.hi{color:var(--acc);font-weight:600;margin-bottom:10px}
+.hl{font-size:18px;color:var(--mute);margin:18px 0 8px}
+.loc{font-size:14px;color:var(--mute);margin-bottom:24px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px;border-top:1px solid var(--rule)}
+.stats div{padding:16px 16px 0 0}
+.stats div+div{padding-left:16px;border-left:1px solid var(--rule)}
+.stats b{display:block;font-size:clamp(26px,3vw,34px);font-weight:600;color:var(--acc);letter-spacing:-.02em}
+.stats span{font-size:14px;color:var(--mute)}
+.photo{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden;box-shadow:12px 12px 0 var(--acc);align-self:start}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 16px;margin-bottom:24px}
+.sh p{color:var(--mute);margin:0;font-size:15px}
+.track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 8px;outline:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 calc((100% - 40px)/3);scroll-snap-align:start;min-width:0;display:flex}
+.card{display:flex;flex-direction:column;width:100%;text-align:left;font:inherit;color:#e8f1f3;background:var(--navy);border:1px solid #1e3a44;border-radius:18px;overflow:hidden;padding:0}
+button.card{cursor:pointer;transition:transform .2s,border-color .2s}
+button.card:hover,button.card:focus-visible{transform:translateY(-3px);border-color:var(--acc)}
+.media{position:relative;height:190px;background:var(--navy2)}
+.media img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;filter:grayscale(.25) brightness(.62)}
+.media::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,transparent 35%,var(--navy))}
+.art{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:20px;padding:22px 22px 40px}
+.mdots{display:grid;grid-template-columns:repeat(10,10px);gap:4px}
+.mdots i{width:10px;height:10px;border-radius:50%;background:#2a4a55}
+.mdots i.on{background:var(--acc)}
+.mbig{font-size:38px;font-weight:700;color:#fff;letter-spacing:-.03em}
+.mbig.sm{font-size:44px;color:#3d5d68}
+.badge{position:absolute;left:20px;bottom:14px;z-index:1;width:44px;height:44px;border-radius:12px;background:color-mix(in srgb,var(--acc) 18%,var(--navy));border:1px solid color-mix(in srgb,var(--acc) 55%,transparent);display:grid;place-items:center}
+.badge svg{width:22px;height:22px;fill:none;stroke:var(--acc);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cb{padding:18px 20px 22px;display:flex;flex-direction:column;flex:1}
+.cb h3{color:#fff;margin-bottom:8px}
+.cb p{color:#a3b8be;font-size:15px;margin:0;flex:1}
+.tg{font-size:12px;color:#8aa6ae;margin-bottom:6px;font-weight:500}
+.go{margin-top:14px;color:var(--acc);font-weight:600;font-size:14px}
+.ctl{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:16px}
+.dots{display:flex;gap:6px;flex-wrap:wrap}
+.dots i{width:8px;height:8px;border-radius:99px;background:var(--quiet);transition:width .2s}
+.dots i.on{width:24px;background:var(--acc)}
+.arrows{display:flex;gap:10px}
+.arr{width:46px;height:46px;border-radius:50%;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.arr svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.arr:hover:not(:disabled){background:var(--acc);border-color:var(--acc);color:#fff}
+.arr:disabled{opacity:.35;cursor:default}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tab{min-height:42px;padding:0 18px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pane{display:none;max-width:820px}
+.pane.on{display:block}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--rule)}
+.tl li{position:relative;padding:0 0 24px 24px}
+.tl li::before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--quiet)}
+.tl li.now::before{background:var(--acc)}
+.tl .when{font-size:13px;color:var(--mute)}
+.tl h3{font-size:18px;margin:2px 0}
+.tl .org{color:var(--mute);font-size:15px;margin-bottom:6px}
+.tl ul{margin:0;padding-left:18px;font-size:15px}
+.it{padding:14px 0;border-top:1px solid var(--rule)}
+.it:first-of-type{border-top:0;padding-top:0}
+.it b{display:block}
+.it span{font-size:14px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--rule);border-radius:999px;padding:6px 12px;font-size:14px}
+footer{border-top:1px solid var(--rule)}
+footer p{color:var(--mute);margin-top:10px}
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:0 24px;margin-top:20px}
+.contacts>*{border-top:1px solid var(--rule);padding:14px 0;text-decoration:none;overflow-wrap:anywhere}
+.contacts a:hover{color:var(--acc)}
+.contacts small{display:block;color:var(--mute);font-size:13px}
+.blank{color:var(--mute)}
+.copy{font-size:13px;margin-top:36px}
+.dlg{width:min(1000px,calc(100% - 24px));max-height:calc(100% - 24px);border:0;border-radius:20px;padding:0;background:var(--bg);color:var(--ink)}
+.dlg::backdrop{background:rgba(8,12,20,.6)}
+.dhead{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;padding:12px 12px 0}
+.x{width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font-size:18px;cursor:pointer}
+.x:hover{background:var(--acc);color:#fff;border-color:var(--acc)}
+.case{padding:0 clamp(18px,4vw,44px) clamp(24px,4vw,44px)}
+.case h2::after{content:"";display:block;width:40px;height:3px;background:var(--acc);margin-top:12px}
+.chead{display:flex;flex-wrap:wrap;gap:4px 12px;margin-bottom:10px;font-size:13px;color:var(--mute)}
+.pill.lead{background:var(--acc);color:#fff;font-weight:600;padding:1px 8px;border-radius:4px}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,40px);margin-top:20px}
+.cgrid h4{margin:16px 0 4px;font-size:16px}
+.cgrid h4:first-child{margin-top:0}
+.cgrid ul{margin:0;padding-left:18px}
+.cgrid li{margin-bottom:6px;font-size:15px}
+.cgrid p{font-size:15px}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tools span{border:1px solid var(--rule);border-radius:4px;font-size:13px;padding:3px 8px}
+.chart{border:1px solid var(--rule);border-radius:12px;padding:18px}
+.chart+.chart{margin-top:14px}
+.chart h5{font-size:17px;margin:0 0 4px;line-height:1.25}
+.chart .sub{font-size:13px;color:var(--mute);margin-bottom:12px}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.2em;gap:10px;align-items:center;margin:7px 0;font-size:14px}
+.row .tr{height:16px;position:relative}
+.row .bar{height:100%;background:var(--quiet);border-radius:0 4px 4px 0}
+.row .bar.hl{background:var(--ink)}
+.row .bar.red{background:var(--acc)}
+.row .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.pair .tr{height:22px;display:grid;gap:2px}
+.pair .tr .bar{height:10px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.ref{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--ink);opacity:.5}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:10px}
+.key i{display:inline-block;width:10px;height:10px;margin-right:6px}
+.case .dots{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:4px;margin:6px 0 10px}
+.case .dots i{width:auto;aspect-ratio:1;height:auto;border-radius:50%;background:var(--quiet)}
+.case .dots i.on{background:var(--acc);width:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--rule)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.win td{font-weight:700;color:var(--acc)}
+.scroll{overflow-x:auto}
+.stack3{display:flex;height:32px;gap:2px;margin:8px 0 6px}
+.stack3 div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;font-weight:600}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.shot{margin:0;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{font-size:13px;color:var(--mute);padding:8px 10px}
+@media(max-width:900px){.cgrid{grid-template-columns:minmax(0,1fr)}.slide{flex-basis:calc((100% - 20px)/2)}.shots{grid-template-columns:minmax(0,1fr)}nav a.l{display:none}}
+@media(max-width:600px){.slide{flex-basis:86%}.row{grid-template-columns:6.8em minmax(0,1fr) 3.8em;font-size:13px}table{font-size:13px}th,td{padding:6px 4px}.hl{font-size:16px}.stats span{font-size:13px}.photo{box-shadow:8px 8px 0 var(--acc)}}
+
+
+.sub{font-style:italic;font-size:20px;color:var(--mute);margin:8px 0 22px}
+.bio p{font-size:16px;color:light-dark(#3a3d42,#c3c7cd);margin-bottom:14px}
+.bio b{color:var(--ink);font-weight:600}
+.about .ctas{margin-top:22px}
+.dark{background:#0b1e26;color:#e8f1f3}
+.dark .sh p{color:#8aa6ae}
+.kick{color:var(--acc);font-weight:600;font-size:14px;margin-bottom:8px}
+.dark h2{color:#fff;font-size:clamp(28px,3.4vw,40px)}
+.dark .card{background:#122a33;border-color:#1e3a44}
+.dark .media::after{background:linear-gradient(to bottom,rgba(18,29,51,.1) 30%,#122a33)}
+.media{height:210px}
+.media img{transition:transform .5s,filter .3s}
+button.card:hover .media img,.card:hover .media img{transform:scale(1.06);filter:grayscale(0) brightness(.75)}
+.card{box-shadow:0 0 0 0 transparent;transition:transform .2s,border-color .2s,box-shadow .2s}
+.card:hover{border-color:var(--acc);box-shadow:0 10px 40px -12px color-mix(in srgb,var(--acc) 60%,transparent)}
+.metric{position:absolute;right:18px;top:16px;z-index:1;text-align:right;max-width:60%}
+.metric b{display:block;font-size:clamp(30px,3.2vw,40px);font-weight:700;color:#fff;letter-spacing:-.03em;line-height:1;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.metric span{font-size:12px;color:#d3e1e5;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.art{justify-content:flex-start;padding:22px 20px 50px}
+.cchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.cchips span{font-size:12px;padding:3px 9px;border-radius:999px;border:1px solid #2a4a55;color:#c2d3d8}
+.badge{width:48px;height:48px}
+.dark .arr{background:transparent;border-color:#2a4a55;color:#e8f1f3}
+.dark .dots i{background:#2a4a55}
+.dark .dots i.on{background:var(--acc)}
+.center{text-align:center;margin-bottom:40px}
+.center p{margin:10px auto 0;color:var(--mute);font-size:18px}
+.center b{color:var(--ink)}
+.orgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 24px;max-width:860px;margin:0 auto}
+.org{text-align:center}
+.ring{width:140px;height:140px;border-radius:50%;border:1.5px solid var(--ink);margin:0 auto 16px;display:grid;place-items:center;overflow:hidden;background:#fff;transition:border-color .2s,transform .2s}
+.org:hover .ring{border-color:var(--acc);transform:translateY(-3px)}
+.ring img{width:78%;height:78%;object-fit:contain}
+.mono{font-weight:700;font-size:26px;color:#0b1e26;letter-spacing:-.02em}
+.org h3{font-size:17px;margin-bottom:6px}
+.org p{font-size:14px;color:var(--mute);margin:0 auto}
+.xp{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.side{display:grid;gap:22px;align-content:start}
+.box h3{margin-bottom:10px}
+.box{padding-bottom:20px;border-bottom:1px solid var(--rule)}
+@media(max-width:900px){.xp{grid-template-columns:minmax(0,1fr)}.orgs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ring{width:110px;height:110px}.orgs{gap:32px 12px}}
+
+/* reference-style: navbar, hero, timeline cards, dark footer */
+.nb .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);overflow:visible;position:relative}
+.brand{width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;text-decoration:none;font-weight:700;font-size:15px;flex:none}
+.brand span{letter-spacing:.02em}
+.menu{display:flex;align-items:center;gap:28px}
+.menu a.l{color:var(--ink);font-weight:500;font-size:15px;text-decoration:none}
+.menu a.l:hover{opacity:.6}
+.btn.p{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--rule);border-radius:12px;background:var(--bg);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.burger i{display:block;width:18px;height:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+.burger[aria-expanded=true] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded=true] i:nth-child(2){opacity:0}
+.burger[aria-expanded=true] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.hero-b{padding-block:clamp(48px,7vw,96px)}
+.hero{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,56px);align-items:center}
+.eyebrow{font-size:15px;color:var(--mute);font-weight:500}
+.hero h1{font-size:clamp(36px,5.2vw,58px);line-height:1.05;font-weight:700;margin:8px 0 22px}
+.bio p{font-size:17px;max-width:60ch}
+.degree{margin-top:18px}
+.photo{border-radius:24px;box-shadow:none;aspect-ratio:4/5}
+.photo::after{content:"";position:absolute;left:18px;bottom:18px;width:14px;height:14px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 6px color-mix(in srgb,var(--acc) 30%,transparent)}
+.fade{animation:fadeUp .7s ease both}
+.d2{animation-delay:.15s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.fade{animation:none}}
+.shp{color:var(--mute);margin:8px 0 0}
+.tl2{display:grid;gap:14px}
+.oc{background:var(--bg);border:1px solid var(--rule);border-radius:14px;transition:border-color .2s,box-shadow .2s}
+.oc:hover{border-color:var(--ink)}
+.oc[open]{border-color:var(--ink);box-shadow:0 8px 30px -18px rgba(0,0,0,.35)}
+.oc summary{list-style:none;display:grid;grid-template-columns:56px minmax(0,1fr) auto 20px;align-items:center;gap:20px;padding:16px 22px;cursor:pointer;min-height:44px}
+.oc summary::-webkit-details-marker{display:none}
+.ol{width:56px;height:56px;border-radius:12px;border:1px solid var(--rule);background:#fff;display:grid;place-items:center;overflow:hidden}
+.ol img{width:84%;height:84%;object-fit:contain}
+.ol .mono{font-size:15px}
+.orr b{display:block;font-weight:600;font-size:17px;line-height:1.3}
+.orr span{font-size:14px;color:var(--mute)}
+.op{font-size:14px;color:var(--mute);white-space:nowrap}
+.chev{width:10px;height:10px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);transition:transform .2s;justify-self:center}
+.oc[open] .chev{transform:rotate(-135deg)}
+.oc ul{margin:0;padding:0 22px 18px 118px;font-size:15px;color:light-dark(#3a3d42,#c3c7cd)}
+.oc li{margin-bottom:6px}
+.strip{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:40px}
+.strip .box{border-bottom:0;padding:0}
+.ft{background:#0b1e26;color:#fff;border-top:0}
+.ft h2{color:#fff;font-size:clamp(30px,4vw,44px)}
+.ft p{color:#a9a9a9}
+.frow{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;margin-top:28px;padding-top:24px;border-top:1px solid #2a2a2a}
+.femail{color:#fff;font-size:clamp(20px,2.6vw,28px);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.femail:hover{color:var(--acc)}
+.socials{display:flex;gap:12px}
+.soc{width:46px;height:46px;border-radius:50%;border:1px solid #fff;display:grid;place-items:center;color:#fff}
+.soc svg{width:20px;height:20px;fill:currentColor}
+.soc:hover{background:#fff;color:#0b1e26}
+.soc.blank{opacity:.35;border-style:dashed}
+.ft .copy{font-size:13px;color:#8a8a8a;margin-top:28px}
+@media(max-width:991px){.burger{display:flex}.menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--rule);padding:8px max(5vw,16px) 16px;z-index:9}.menu.open{display:flex}.menu a.l{padding:14px 0;border-bottom:1px solid var(--rule)}.menu .btn{margin-top:14px;justify-content:center}}
+@media(max-width:767px){.hero{grid-template-columns:minmax(0,1fr)}.photo{order:0;max-width:320px;aspect-ratio:4/5}.strip{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:479px){.hero h1{font-size:34px}.oc summary{grid-template-columns:44px minmax(0,1fr) 20px;gap:14px;padding:14px 16px}.ol{width:44px;height:44px}.op{grid-column:2;grid-row:2;margin-top:-10px}.chev{grid-column:3;grid-row:1}.oc ul{padding:0 16px 16px 16px}}
+
+/* organisation circles + detail pop-ups */
+.big2{font-size:clamp(32px,4.4vw,50px)}
+.orgs{grid-template-columns:repeat(4,minmax(0,1fr));max-width:1100px;gap:36px 24px}
+.org{display:block;width:100%;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:center}
+.ring{width:min(190px,100%);height:auto;aspect-ratio:1;border:1px solid var(--ink);margin:0 auto 18px;display:grid;place-items:center;transition:transform .25s,box-shadow .25s,border-color .25s}
+.ring img{width:70%;height:70%}
+.org:hover .ring,.org:focus-visible .ring{transform:translateY(-4px);border-color:var(--acc);box-shadow:0 14px 30px -16px color-mix(in srgb,var(--acc) 70%,transparent)}
+.org:focus-visible{outline:none}
+.org h3{font-size:18px;font-weight:600;margin-bottom:8px}
+.org p{font-size:15px}
+.hint{text-align:center;color:var(--mute);font-size:14px;margin:32px auto 0}
+.strip{margin-top:0}
+.odl{padding:0 clamp(18px,4vw,44px) clamp(24px,4vw,40px)}
+.ohead{display:flex;gap:20px;align-items:center;margin-bottom:18px}
+.ring.sm{width:96px;margin:0;flex:none}
+.omet{color:var(--mute);font-size:15px;margin-top:6px}
+.odl h4{font-size:16px;margin:22px 0 8px}
+.odl ul{margin:0;padding-left:18px}
+.odl li{margin-bottom:6px}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gal figure{margin:0;border:1px solid var(--rule);border-radius:12px;overflow:hidden;background:var(--alt)}
+.gal img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top left}
+.gal figcaption{font-size:13px;color:var(--mute);padding:8px 10px}
+.ph>div{aspect-ratio:4/3;display:grid;place-items:center;align-content:center;gap:6px;color:var(--mute);font-size:13px;border-bottom:1px dashed var(--rule)}
+.ph svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.5}
+@media(max-width:900px){.orgs{grid-template-columns:repeat(2,minmax(0,1fr))}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:479px){.ring.sm{width:72px}.ohead{gap:14px}}
+.mono{font-size:clamp(15px,2vw,22px);line-height:1.1;padding:0 12%;color:#ff6a00;font-weight:700}
+.ring.sm .mono{font-size:13px}
+.gal img[src*="ph-"]{object-position:center 30%}
+
+/* intro slider */
+.intro{position:relative;background:linear-gradient(100deg,light-dark(#e3ecee,#0f1d22),light-dark(#ffffff,#0b1418) 60%,light-dark(#eef3f4,#0f1d22));overflow:hidden}
+.itrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.itrack::-webkit-scrollbar{display:none}
+@media(prefers-reduced-motion:reduce){.itrack{scroll-behavior:auto}}
+.islide{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center;padding:clamp(28px,4vw,56px) max(5vw,16px,calc((100% - 1240px)/2)) clamp(56px,7vw,96px);box-sizing:border-box}
+.iph{position:relative;aspect-ratio:1/1;border-radius:10px;overflow:hidden;background:var(--rule);box-shadow:0 20px 50px -30px rgba(0,0,0,.5)}
+.iph img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}
+.iarr{position:absolute;bottom:18px;width:56px;height:56px;border-radius:50%;border:1px solid rgba(14,42,51,.25);background:rgba(240,246,247,.88);color:#0e2a33;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(4px);transition:transform .2s,background .2s}
+.iarr svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.iarr:hover{transform:scale(1.06);background:#fff}
+.iarr:disabled{opacity:.35;cursor:default;transform:none}
+.ip{left:18px}.in{right:18px}
+.sgreet{font-size:clamp(22px,2.6vw,30px);font-weight:600;line-height:1.15;color:var(--ink)}
+.sgreet span{font-weight:400}
+.sh1{font-size:clamp(34px,4.6vw,54px);line-height:1.05;font-weight:700;margin:14px 0 22px;color:var(--ink);letter-spacing:-.03em}
+.sh1.lg{font-weight:500;font-size:clamp(36px,5vw,62px);margin-top:0}
+.itx p{font-size:17px;color:var(--mute);max-width:52ch;margin-bottom:24px}
+.itx b{color:var(--ink);font-weight:600}
+.itx .btn{border-radius:6px}
+.idots{position:absolute;left:50%;transform:translateX(-50%);bottom:26px;display:flex;gap:8px}
+.idots i{width:8px;height:8px;border-radius:99px;background:var(--quiet);transition:width .25s,background .25s}
+.idots i.on{width:26px;background:var(--acc)}
+.angle{background:#0f4f55;color:#fff;clip-path:polygon(0 18%,100% 0,100% 82%,0 100%);margin-top:-36px;position:relative;padding:clamp(44px,6vw,72px) max(5vw,16px)}
+.astats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;text-align:center}
+.astats b{display:block;font-size:clamp(30px,4vw,46px);font-weight:600;letter-spacing:-.02em}
+.astats span{font-size:13px;letter-spacing:.02em;color:#cfe5e6}
+.hero-b{padding-top:clamp(48px,6vw,80px)}
+@media(max-width:767px){.islide{grid-template-columns:minmax(0,1fr);gap:22px}.iph{max-width:440px;width:100%;aspect-ratio:4/3.4}.angle{clip-path:polygon(0 8%,100% 0,100% 92%,0 100%);margin-top:-20px}}
+@media(max-width:479px){.astats{gap:8px}.astats span{font-size:12px}.iarr{width:48px;height:48px}}
+.orgs{display:flex;flex-wrap:wrap;justify-content:center}
+.orgs .org{flex:0 1 calc((100% - 72px)/4)}
+@media(max-width:900px){.orgs .org{flex-basis:calc((100% - 24px)/2)}}
+.ring.full{border-color:transparent}.ring.full img{width:100%;height:100%;object-fit:cover}
+
+.ghl{margin-top:22px}.ghl a{display:inline-block;border:1px solid var(--acc);color:var(--acc);border-radius:999px;padding:8px 16px;font-weight:600;text-decoration:none}.ghl a:hover{background:var(--acc);color:#fff}
+</style>
+</head>
+<body>
+<nav class="nb"><div class="wrap"><a class="brand" href="#top" aria-label="Home"><span>KF</span></a>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <div class="menu"><a class="l" href="#about">About me</a><a class="l" href="#projects">Projects</a><a class="l" href="#services">Expertise</a><a class="l" href="#history">Experience</a><a class="btn p" href="mailto:khfahimfaisal@gmail.com?subject=Let%27s%20book%20a%20call">Book a call</a></div>
+</div></nav>
+
+<section class="intro" id="top" aria-label="Introduction"><div class="itrack"><div class="islide" role="group" aria-label="Slide 1 of 3"><div class="iph"><img src="img/portrait.jpg" alt="Portrait of Kh. Fahim Faisal"><button class="iarr ip" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button class="iarr in" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div><div class="itx"><div class="sgreet">Hi,<br>I'm <span>Kh. Fahim Faisal</span></div><h1 class="sh1">This is my portfolio website</h1><a class="btn p" href="#projects"><span aria-hidden="true">›</span> View my projects</a></div></div><div class="islide" role="group" aria-label="Slide 2 of 3"><div class="iph"><img src="img/slide-work.jpg" alt="Fahim working on his laptop" loading="lazy"><button class="iarr ip" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button class="iarr in" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div><div class="itx"><h2 class="sh1 lg">Turning business data into decisions.</h2><p>I build <b>dashboards</b>, <b>SQL analysis</b> and <b>predictive models</b> with <b>Power BI, BigQuery and Python</b>. Commercial work taught me that <b>an insight only matters if someone acts on it</b>.</p><a class="btn p" href="#projects"><span aria-hidden="true">›</span> View my projects</a></div></div><div class="islide" role="group" aria-label="Slide 3 of 3"><div class="iph"><img src="img/slide-deakin.jpg" alt="Fahim at the Deakin University sign" loading="lazy" style="object-position:center center"><button class="iarr ip" type="button" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button class="iarr in" type="button" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div><div class="itx"><h2 class="sh1 lg">From key accounts to analytics.</h2><p><b>40+ enterprise accounts</b> at <b>Alibaba Group</b>, then a <b>Master of Business Analytics</b> at <b>Deakin University</b>. I bring <b>commercial sense</b> to every chart.</p><a class="btn p" href="#projects"><span aria-hidden="true">›</span> View my projects</a></div></div></div><div class="idots" aria-hidden="true"><i class="on"></i><i></i><i></i></div></section>
+<div class="angle"><div class="wrap astats"><div><b>45%</b><span>Sales uplift on enterprise accounts</span></div><div><b>9</b><span>Analytics projects delivered</span></div><div><b>1.58M</b><span>Records modelled in my capstone</span></div></div></div>
+
+<header class="band hero-b" id="about"><div class="wrap hero">
+  <div class="fade">
+    <div class="eyebrow">About me</div>
+    <h1>Data-driven business analyst.</h1>
+    <div class="bio">
+      <p>I started in <b>commercial roles</b>, not code. At <b>Alibaba Group</b> (Daraz Bangladesh) I managed <b>40+ enterprise accounts</b>, and every growth conversation began with a dashboard: <b>Power BI</b>, <b>Category 360</b> and <b>MoM and WoW reports</b>. Turning those insights into <b>pricing, promotion and visibility plans</b> helped drive a <b>45% sales uplift</b>.</p>
+      <p>Now I build the analysis myself: <b>SQL in BigQuery</b>, <b>Python</b>, <b>machine learning</b> and <b>NLP</b>. My capstone with <b>World Vision Australia</b> built a model that reaches <b>4x more</b> future ongoing donors than random calling.</p>
+      <p>I'm looking for <b>Business Analyst and analytics roles</b> in Melbourne where data shapes the next decision.</p>
+      <p class="degree"><b>Master of Business Analytics, Deakin University</b></p>
+    </div>
+    <div class="ctas"><a class="btn p" href="mailto:khfahimfaisal@gmail.com?subject=Let%27s%20book%20a%20call">Book a call</a><a class="btn" href="#projects">View projects</a></div>
+  </div>
+  <div class="photo fade d2"><img src="img/portrait.jpg" alt="Portrait of Kh. Fahim Faisal"></div>
+</div></header>
+
+<div class="dark">
+<section class="band" id="projects"><div class="wrap">
+  <div class="sh"><div><div class="kick">Projects</div><h2>Real problems, measurable results</h2></div><p>Tap a card for the full case study</p></div>
+  <div class="car" id="c-proj"><div class="track" tabindex="0"><div class="slide"><button class="card" data-open="wva" type="button"><div class="media"><div class="art"><div class="mdots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div></div><div class="metric"><b>4.06x</b><span>lift over random calling</span></div><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h4l3-8 4 16 3-8h6"/></svg></span></div><div class="cb"><div class="tg">Featured · Industry capstone</div><h3>Donor conversion model, World Vision Australia</h3><p>A ranking that tells a contact centre who to call first each day.</p><span class="go">View case study <span aria-hidden="true">→</span></span></div></button></div><div class="slide"><button class="card" data-open="safetel" type="button"><div class="media"><img src="img/safetel-consumer.jpg" alt="" loading="lazy"><div class="metric"><b>30%</b><span>issues unresolved on first call</span></div><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span></div><div class="cb"><div class="tg">Power BI</div><h3>BI dashboards for SafeTel</h3><p>Three Power BI dashboards and a KPI set for a telecom provider.</p><span class="go">View case study <span aria-hidden="true">→</span></span></div></button></div><div class="slide"><button class="card" data-open="urbannest" type="button"><div class="media"><img src="img/urbannest-rfm.jpg" alt="" loading="lazy"><div class="metric"><b>69%</b><span>of revenue from 46% of customers</span></div><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c1.9.7 3 2.4 3.5 5.2"/></svg></span></div><div class="cb"><div class="tg">BigQuery SQL</div><h3>RFM segmentation for UrbanNest</h3><p>BigQuery SQL segmentation of 23,750 transactions.</p><span class="go">View case study <span aria-hidden="true">→</span></span></div></button></div><div class="slide"><button class="card" data-open="pulsepath" type="button"><div class="media"><img src="img/pulsepath-region.jpg" alt="" loading="lazy"><div class="metric"><b>+73%</b><span>cost per responder, Social vs Email</span></div><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span></div><div class="cb"><div class="tg">BigQuery · Looker Studio</div><h3>Engagement strategy for PulsePath</h3><p>Five-table join revealing which outreach channels waste budget.</p><span class="go">View case study <span aria-hidden="true">→</span></span></div></button></div><div class="slide"><button class="card" data-open="ev" type="button"><div class="media"><img src="img/ev-topics.jpg" alt="" loading="lazy"><div class="metric"><b>7</b><span>topics, barriers vs enablers</span></div><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span></div><div class="cb"><div class="tg">NLP · Python</div><h3>EV adoption sentiment and topics</h3><p>VADER and LDA on 1,336 Reddit comments.</p><span class="go">View case study <span aria-hidden="true">→</span></span></div></button></div><div class="slide"><button class="card" data-open="dl" type="button"><div class="media"><img src="img/dl-confusion.jpg" alt="" loading="lazy"><div class="metric"><b>0.932</b><span>R² from a 577-parameter MLP</span></div><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></div><div class="cb"><div class="tg">Deep learning · TensorFlow</div><h3>Benchmarking 16 neural networks</h3><p>Regression, image and forecasting models where smaller often won.</p><span class="go">View case study <span aria-hidden="true">→</span></span></div></button></div><div class="slide"><div class="card"><div class="media"><div class="art"></div><div class="metric"><b>$36,270</b><span>minimum cost per cycle</span></div><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="6" r="2.5"/><path d="M7.5 18H16a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h8.5"/></svg></span></div><div class="cb"><div class="tg">Excel Solver · MIS775</div><h3>Logistics network optimisation</h3><p>Minimum-cost plan for a 13-node, 22-route Victorian supply network, stress-tested for disruptions.</p></div></div></div><div class="slide"><div class="card"><div class="media"><div class="art"></div><div class="metric"><b>91%</b><span>accuracy</span></div><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3L4 21M16 3l4 18M12 5v3M12 11v3M12 17v3"/></svg></span></div><div class="cb"><div class="tg">Python · MIS710</div><h3>Road accident risk prediction</h3><p>Regularised logistic regression on 3,719 road segments plus K-Means risk profiles.</p></div></div></div><div class="slide"><div class="card"><div class="media"><div class="art"></div><div class="metric"><b>93.1%</b><span>fraud recall</span></div><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/></svg></span></div><div class="cb"><div class="tg">RapidMiner · MIS772</div><h3>Transaction fraud detection</h3><p>Decision tree vs k-NN with cross-validation in RapidMiner.</p></div></div></div></div><div class="ctl"><div class="dots" aria-hidden="true"></div><div class="arrows"><button class="arr prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arr next" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div></div>
+</div></section>
+</div>
+
+<section class="band" id="services"><div class="wrap">
+  <div class="sh"><h2>Expertise</h2><p>Swipe or use the arrows</p></div>
+  <div class="car" id="c-serv"><div class="track" tabindex="0"><div class="slide"><div class="card"><div class="media"><img src="img/safetel-consumer.jpg" alt="" loading="lazy"><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span></div><div class="cb"><h3>Dashboard development</h3><p>Interactive dashboards built around one stakeholder question each.</p></div></div></div><div class="slide"><div class="card"><div class="media"><img src="img/safetel-service.jpg" alt="" loading="lazy"><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span></div><div class="cb"><h3>BI reporting and KPIs</h3><p>KPI sets and recurring reports that show the gap and who should act.</p></div></div></div><div class="slide"><div class="card"><div class="media"><img src="img/dl-confusion.jpg" alt="" loading="lazy"><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span></div><div class="cb"><h3>Predictive analytics</h3><p>Classification, ranking and forecasting, judged by lift, not just accuracy.</p></div></div></div><div class="slide"><div class="card"><div class="media"><img src="img/urbannest-rfm.jpg" alt="" loading="lazy"><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c1.9.7 3 2.4 3.5 5.2"/></svg></span></div><div class="cb"><h3>Customer segmentation</h3><p>RFM and value segments that show where revenue really comes from.</p></div></div></div><div class="slide"><div class="card"><div class="media"><img src="img/pulsepath-region.jpg" alt="" loading="lazy"><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span></div><div class="cb"><h3>Campaign and retention analysis</h3><p>Channel cost, uptake and retention analysis that tells marketing where to move budget.</p></div></div></div><div class="slide"><div class="card"><div class="media"><img src="img/ev-topics.jpg" alt="" loading="lazy"><span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span></div><div class="cb"><h3>Text analytics</h3><p>Sentiment and topic modelling that turns customer comments into themes.</p></div></div></div></div><div class="ctl"><div class="dots" aria-hidden="true"></div><div class="arrows"><button class="arr prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="arr next" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div></div>
+</div></section>
+
+<section class="band" id="history"><div class="wrap">
+  <div class="center"><h2 class="big2">Organization history</h2><p>Where I have <b>learned</b>, <b>worked</b> and <b>contributed</b>.</p></div>
+  <div class="orgs"><button class="org" type="button" data-open="org-deakin"><span class="ring"><img src="img/logo-deakin.png" alt="Deakin logo"></span><h3>Master of Business Analytics</h3><p>Melbourne, AU</p></button><button class="org" type="button" data-open="org-wva"><span class="ring full"><img src="img/logo-wva.png" alt="World Vision logo"></span><h3>Data Analyst, Industry Capstone</h3><p>Melbourne, AU</p></button><button class="org" type="button" data-open="org-alibaba"><span class="ring full"><img src="img/logo-alibaba.png" alt="Alibaba Group logo"></span><h3>Key Account Manager, Commercial</h3><p>Dhaka, BD</p></button><button class="org" type="button" data-open="org-telenor"><span class="ring"><img src="img/logo-telenor.png" alt="telenor logo"></span><h3>Sales and Distribution Intern</h3><p>Dhaka, BD</p></button><button class="org" type="button" data-open="org-bup"><span class="ring"><img src="img/logo-bup.png" alt="BUP logo"></span><h3>BBA in Marketing</h3><p>Dhaka, BD</p></button></div>
+  <p class="hint">Tap a logo to see what I did there.</p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+  <div class="strip"><div class="box"><h3>Certifications</h3>
+        <div class="it"><b>Intermediate SQL: Data Reporting and Analysis</b><span>LinkedIn Learning · Sep 2026</span></div>
+        <div class="it"><b>Microsoft Azure AI Essentials: Workloads and Machine Learning on Azure</b><span>Microsoft · Sep 2026</span></div>
+        <div class="it"><b>Power BI Essential Training (2024)</b><span>LinkedIn Learning · Jan 2026</span></div></div><div class="box"><h3>Skills</h3>
+        <div class="chips"><span>SQL / BigQuery</span><span>Python</span><span>Power BI</span><span>Power Query</span><span>Looker Studio</span><span>Excel and Solver</span><span>scikit-learn</span><span>XGBoost</span><span>TensorFlow</span><span>NLP</span><span>Statistical modelling</span><span>Requirement analysis</span><span>Stakeholder management</span><span>Process improvement</span><span>Google Analytics</span><span>PowerPoint</span><span>WordPress</span><span>Meta Business Suite</span><span>Market research</span><span>Campaign design</span><span>Negotiation</span><span>Brand management</span></div></div></div>
+</div></section>
+
+<footer class="ft" id="contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>Open to Business Analyst and analytics roles in Melbourne and remote.</p>
+  <div class="frow">
+    <a class="femail" href="mailto:khfahimfaisal@gmail.com">khfahimfaisal@gmail.com</a>
+    <div class="socials">
+      <a class="soc" href="https://www.linkedin.com/in/kh-fahim-faisal" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.02c0-1.2-.02-2.74-1.67-2.74-1.67 0-1.93 1.3-1.93 2.65V21h-4z"/></svg></a>
+      <a class="soc" href="https://github.com/khandakerf1100" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+      <a class="soc" href="tel:+61413546916" aria-label="Phone"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a>
+    </div>
+  </div>
+  <p class="copy">0413 546 916 · Greater Melbourne · Project figures come from my coursework reports; World Vision Australia results are aggregate only, under NDA. © 2026 Kh. Fahim Faisal</p>
+</div></footer>
+
+<dialog class="dlg" id="d-wva"><div class="dhead"><button class="x" type="button" aria-label="Close">✕</button></div><article class="case">
+    <div class="chead"><span class="pill lead">Lead project</span><span class="pill">MIS779 industry capstone</span><span class="pill">Jul to Sep 2026</span><span class="pill">Data Analyst, team of 5</span><span class="pill">Client under NDA</span></div>
+    <h2>Which one-off donors should the contact centre call first?</h2>
+    <div class="cgrid">
+      <div>
+        <h4>Problem</h4>
+        <p>World Vision Australia's open brief was to convert more one-off donors into ongoing supporters. Conversion is rare (0.47 per 1,000 eligible supporters), so blanket outreach wastes contact-centre time. With the client, we narrowed it to one daily decision: who to call first.</p>
+        <h4>Approach</h4>
+        <ul>
+          <li>I wrote the client brief, framing it as a customer-lifetime-value problem: acquiring a donor costs 5 to 7 times more than keeping one.</li>
+          <li>I led the descriptive, demographic and communication-engagement analysis in Python and Power BI, using medians and recency bands because gifts were heavily skewed and age was missing for over half of records.</li>
+          <li>The team linked four confidential datasets (1.69M donations, 966K communications, 52K commitments, 60K supporters) into 1.58M leakage-safe snapshots and co-built an XGBoost ranking model, validated on a later time period.</li>
+        </ul>
+        <h4>Results</h4>
+        <ul>
+          <li>Top 10% of ranked supporters captured 40.64% of converters (4.06x lift, ROC AUC 0.732); top 20% captured 54.34%.</li>
+          <li>Ongoing supporters give about 7 times more ($2,291 vs $318 mean), and 56% of repeat donors had received one communication or fewer.</li>
+          <li>My engagement finding, adding communication history, lifted top-10% capture from 27.85% to 36.53% in testing and became the model's strongest signal.</li>
+          <li>Recommended a daily ranked contact queue and a randomised pilot that respects do-not-contact rules, to test cause and effect before scaling.</li>
+        </ul>
+        <div class="tools"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>XGBoost</span><span>Power BI</span><span>Power Query</span><span>Excel</span></div>
+      </div>
+      <div>
+        <div class="chart">
+          <h5>Call 10%, reach 41 of every 100 converters</h5>
+          <div class="sub">Each dot is one future converter; teal ones are reached by calling the model's top 10%</div>
+          <div class="dots" id="dots" role="img" aria-label="41 of 100 dots highlighted"></div>
+          <div id="c-wva"></div>
+          <p class="note">Aggregate results only; data, slides and code stay with the client under NDA. Model built as a team.</p>
+        </div>
+        <div class="chart">
+          <h5>Communication history was the missing signal</h5>
+          <div class="sub">Top-10% capture before and after adding communication features</div>
+          <div id="c-wva2"></div>
+        </div>
+      </div>
+    </div>
+  <p class="ghl"><a href="https://github.com/khandakerf1100/world-vision-donor-conversion" target="_blank" rel="noopener">Read the full write-up on GitHub →</a></p>
+  </article></dialog><dialog class="dlg" id="d-urbannest"><div class="dhead"><button class="x" type="button" aria-label="Close">✕</button></div><article class="case">
+    <div class="chead"><span class="pill">MIS784 Marketing Analytics</span><span class="pill">2026</span><span class="pill">Individual</span></div>
+    <h2>UrbanNest: 46% of customers earn 69% of revenue</h2>
+    <div class="cgrid">
+      <div>
+        <h4>Problem</h4>
+        <p>An omnichannel retailer wanted to know which customers drive revenue, and how loyalty, promotions, email engagement and channel shape behaviour and satisfaction.</p>
+        <h4>Approach</h4>
+        <ul>
+          <li>Quality-checked nulls and outliers in Google BigQuery, then joined 23,750 transactions from 2,860 customers on ClientID.</li>
+          <li>Scored recency, frequency and spend into quintiles with SQL window functions (NTILE) and grouped customers into five RFM segments.</li>
+          <li>Compared loyalty tiers, promotion responsiveness and fulfilment methods on spend, frequency and satisfaction.</li>
+        </ul>
+        <h4>Results</h4>
+        <ul>
+          <li>Champions and Loyal customers generated about $2.35M, 69% of 2025 revenue.</li>
+          <li>Loyalty value comes from visits, not basket size: Platinum customers average 16.2 transactions vs 4.8 for Bronze, at almost the same spend per visit ($145 vs $141).</li>
+          <li>Online Standard Delivery handles 56% of online orders but has the lowest satisfaction (3.52 vs 3.63 for Express). Recommended promoting Express, fixing Standard, and targeting Potential Loyalists ($886 average spend) with engagement data.</li>
+        </ul>
+        <div class="tools"><span>BigQuery SQL</span><span>Window functions</span><span>RFM segmentation</span><span>Excel</span></div>
+      </div>
+      <div class="chart">
+        <h5>Top two segments punch far above their size</h5>
+        <div class="sub">Share of customers vs share of 2025 revenue, by RFM segment</div>
+        <div id="c-rfm"></div>
+        <div class="key"><span><i style="background:var(--quiet)"></i>Customers</span><span><i style="background:var(--teal)"></i>Revenue</span></div>
+        <p class="note">Revenue share = segment size × average spend, from the BigQuery segment summary.</p>
+      </div>
+    </div>
+  <p class="ghl"><a href="https://github.com/khandakerf1100/urbannest-rfm-bigquery" target="_blank" rel="noopener">See the SQL and report on GitHub →</a></p>
+  </article></dialog><dialog class="dlg" id="d-pulsepath"><div class="dhead"><button class="x" type="button" aria-label="Close">✕</button></div><article class="case">
+    <div class="chead"><span class="pill">MIS784 Marketing Analytics</span><span class="pill">2026</span><span class="pill">Report lead, team of 3</span></div>
+    <h2>PulsePath: campaigns got clicks, not care</h2>
+    <div class="cgrid">
+      <div>
+        <h4>Problem</h4>
+        <p>A community health social enterprise had grown sign-ups but saw slow activation, many one-time users and unclear returns on $293,909 of outreach across 74 campaigns.</p>
+        <h4>Approach</h4>
+        <ul>
+          <li>Joined five datasets (3,598 users, 5,003 services, 3,024 app users, 74 campaigns) into one user-level table in BigQuery, one row per user.</li>
+          <li>Set an evidence-based lapse threshold from gaps between visits (median 114 days; 92% of returns within a year).</li>
+          <li>Measured activation lag, 180-day return, RFM value, cost per responder and 30-day service uptake, and built the Looker Studio dashboard.</li>
+        </ul>
+        <h4>Results</h4>
+        <ul>
+          <li>Only 37% of first-time users returned within 180 days; low-income users returned least (32%).</li>
+          <li>238 "Cannot lose" users held 17.4% of service value yet had been inactive for 241 days on average; 92% are reachable in-app.</li>
+          <li>Responders and non-responders used a service at almost the same rate (10.4% vs 10.2%). Recommended moving budget from Social and SMS to Email, App Push and partners, and judging campaigns by uptake with control groups.</li>
+        </ul>
+        <div class="tools"><span>BigQuery SQL</span><span>Looker Studio</span><span>RFM</span><span>Retention analysis</span></div>
+      </div>
+      <div class="chart">
+        <h5>Social costs 73% more per responder than Email</h5>
+        <div class="sub">Outreach cost per responding user, by channel (dashed line: $110 average)</div>
+        <div id="c-pp"></div>
+        <p class="note">Response rates were similar across channels (23% to 28%), so cost is what separates them.</p>
+      </div>
+    </div>
+  <p class="ghl"><a href="https://github.com/khandakerf1100/pulsepath-engagement-bigquery" target="_blank" rel="noopener">See the SQL on GitHub →</a></p>
+  </article></dialog><dialog class="dlg" id="d-ev"><div class="dhead"><button class="x" type="button" aria-label="Close">✕</button></div><article class="case">
+    <div class="chead"><span class="pill">MIS780 Advanced AI for Business</span><span class="pill">2026</span><span class="pill">Individual</span></div>
+    <h2>EV adoption: the loudest topic is not the most persuasive</h2>
+    <div class="cgrid">
+      <div>
+        <h4>Problem</h4>
+        <p>What helps and what holds back electric vehicle adoption in Australia, judged from 1,336 Reddit comments across 11 threads, for car makers and charging providers.</p>
+        <h4>Approach</h4>
+        <ul>
+          <li>Cleaned and tokenised the text with NLTK, testing and rejecting stemming because it blurred charging topics.</li>
+          <li>Chose an LDA model with 7 topics by comparing coherence for 2 to 10 topics (best 0.706), then checked the topics by hand.</li>
+          <li>Scored each comment with VADER and compared each topic's volume against its sentiment.</li>
+        </ul>
+        <h4>Results</h4>
+        <ul>
+          <li>Barriers: value-for-money doubts, distrust of Chinese-made brands and premium pricing.</li>
+          <li>Enablers: ownership experience, running-cost savings and home charging.</li>
+          <li>The most discussed topic (petrol vs EV switching, 16.1% of discussion) is only mildly positive. Recommended brand-trust and owner-testimonial messaging over broad comparison ads.</li>
+        </ul>
+        <div class="tools"><span>Python</span><span>NLTK</span><span>Gensim / LDA</span><span>VADER</span><span>pandas</span></div>
+      </div>
+      <div class="chart">
+        <h5>Owners' stories beat petrol-vs-EV debates</h5>
+        <div class="sub">Average sentiment by topic (VADER compound), with share of discussion. Dashed line: 0.191 overall</div>
+        <div id="c-ev"></div>
+      </div>
+    </div>
+  </article></dialog><dialog class="dlg" id="d-dl"><div class="dhead"><button class="x" type="button" aria-label="Close">✕</button></div><article class="case">
+    <div class="chead"><span class="pill">MIS780 Advanced AI for Business</span><span class="pill">2026</span><span class="pill">Individual</span></div>
+    <h2>Deep learning: bigger models did not win</h2>
+    <div class="cgrid">
+      <div>
+        <h4>Problem</h4>
+        <p>Three client problems for a consultancy: predict building heating load for energy ratings, sort recyclables from photos, and forecast 7 days of maximum temperature.</p>
+        <h4>Approach</h4>
+        <ul>
+          <li>Built 16 TensorFlow/Keras models (MLPs, CNNs, LSTM and GRU) plus a linear baseline.</li>
+          <li>Changed one design factor at a time (depth, dropout, optimiser, filter size, window) so each result says what that factor did.</li>
+          <li>Used early stopping, a time-ordered split for the forecast and scalers fitted on training data only to avoid leakage.</li>
+        </ul>
+        <h4>Results</h4>
+        <ul>
+          <li>Heating load: a 577-parameter MLP reached R² 0.932, beating deeper nets of up to 13,057 parameters and the linear baseline (0.915).</li>
+          <li>Recyclables: batch normalisation gave the best CNN (69% accuracy, kappa 0.64 across 7 classes); metal was the weakest class because of glare.</li>
+          <li>Forecasting: the simplest LSTM setup was best (R² 0.527, MAE 2.56°C). Flagged where each model is unreliable, such as extreme-heat days, and recommended confidence flags before deployment.</li>
+        </ul>
+        <div class="tools"><span>Python</span><span>TensorFlow / Keras</span><span>scikit-learn</span><span>Experiment design</span></div>
+      </div>
+      <div class="chart">
+        <h5>More parameters did not buy accuracy</h5>
+        <div class="sub">Test-set results; best model in each task highlighted</div>
+        <div class="scroll" id="c-dl"></div>
+      </div>
+    </div>
+  </article></dialog><dialog class="dlg" id="d-safetel"><div class="dhead"><button class="x" type="button" aria-label="Close">✕</button></div><article class="case">
+    <div class="chead"><span class="pill">MIS781 Business Intelligence</span><span class="pill">2025 to 2026</span><span class="pill">Individual</span></div>
+    <h2>SafeTel: slow fixes are where satisfaction falls</h2>
+    <div class="cgrid">
+      <div>
+        <h4>Problem</h4>
+        <p>A telecom provider's senior leaders needed one view of customers, revenue and service quality, each from their own angle.</p>
+        <h4>Approach</h4>
+        <ul>
+          <li>Specified and built a purpose-made dataset across four tables: customers, monthly spend, sales and service interactions.</li>
+          <li>Designed three Power BI dashboards for three audiences: Consumer Insights, Business Performance, and Service and Compliance.</li>
+          <li>Turned gaps into a KPI set for ongoing monitoring: churn-risk mix, first-call resolution, resolution time and satisfaction.</li>
+        </ul>
+        <h4>Results</h4>
+        <ul>
+          <li>40% of customers sat at medium churn risk: quiet disengagement rather than immediate loss.</li>
+          <li>30% of issues were not resolved on the first call, and issues taking over 60 minutes scored 2.55 out of 5 against 3.84 for faster fixes.</li>
+          <li>Recommended first-call resolution targets, plan upgrades for price-sensitive groups and retention offers for medium-risk customers.</li>
+        </ul>
+        <div class="tools"><span>Power BI</span><span>DAX</span><span>Excel</span><span>KPI design</span></div>
+      </div>
+      <div class="chart">
+        <h5>Satisfaction drops when the first call fails</h5>
+        <div class="sub">Average satisfaction (1 to 5) by service outcome</div>
+        <div id="c-st"></div>
+        <h5 style="margin-top:20px;font-size:16px">Churn-risk mix of customers</h5>
+        <div class="stack3" id="c-churn"></div>
+        <p class="note">Dataset built for the assignment (100 customer records), so read these as dashboard design results, not market findings.</p>
+      </div>
+    </div>
+    <div class="shots"><figure class="shot"><img src="img/safetel-consumer.jpg" alt="Consumer Insights dashboard" loading="lazy"><figcaption>Consumer Insights dashboard</figcaption></figure><figure class="shot"><img src="img/safetel-business.jpg" alt="Business Performance dashboard" loading="lazy"><figcaption>Business Performance dashboard</figcaption></figure><figure class="shot"><img src="img/safetel-service.jpg" alt="Service and Compliance dashboard" loading="lazy"><figcaption>Service and Compliance dashboard</figcaption></figure>
+    </div>
+  <p class="ghl"><a href="https://github.com/khandakerf1100/safetel-powerbi-dashboards" target="_blank" rel="noopener">See the dashboards and report on GitHub →</a></p>
+  </article></dialog><dialog class="dlg" id="d-org-deakin"><div class="dhead"><button class="x" type="button" aria-label="Close">✕</button></div><div class="odl"><div class="ohead"><span class="ring sm"><img src="img/logo-deakin.png" alt="Deakin logo"></span><div><h2>Master of Business Analytics</h2><div class="omet">Deakin University · 2025 to 2026 · Melbourne, AU</div></div></div><h4>What I did</h4><ul><li>Python, SQL (BigQuery), Power BI, machine learning, NLP and decision modelling.</li><li>Industry capstone with World Vision Australia: donor conversion model with 4.06x lift.</li></ul><h4>Photos</h4><div class="gal"><figure><img src="img/safetel-consumer.jpg" alt="Power BI dashboard, MIS781" loading="lazy"><figcaption>Power BI dashboard, MIS781</figcaption></figure><figure><img src="img/urbannest-rfm.jpg" alt="BigQuery RFM segments, MIS784" loading="lazy"><figcaption>BigQuery RFM segments, MIS784</figcaption></figure><figure><img src="img/pulsepath-region.jpg" alt="Looker Studio analysis, MIS784" loading="lazy"><figcaption>Looker Studio analysis, MIS784</figcaption></figure><figure><img src="img/ev-topics.jpg" alt="LDA topic model, MIS780" loading="lazy"><figcaption>LDA topic model, MIS780</figcaption></figure><figure><img src="img/dl-confusion.jpg" alt="CNN results, MIS780" loading="lazy"><figcaption>CNN results, MIS780</figcaption></figure><figure><img src="img/cert-powerbi.jpg" alt="Power BI certificate" loading="lazy"><figcaption>Power BI certificate</figcaption></figure></div></div></dialog><dialog class="dlg" id="d-org-wva"><div class="dhead"><button class="x" type="button" aria-label="Close">✕</button></div><div class="odl"><div class="ohead"><span class="ring sm full"><img src="img/logo-wva.png" alt="World Vision logo"></span><div><h2>Data Analyst, Industry Capstone</h2><div class="omet">World Vision Australia (via Deakin MIS779) · Jul to Sep 2026 · Melbourne, AU</div></div></div><h4>What I did</h4><ul><li>Turned an open brief into one daily decision: which one-off donors the contact centre should call first.</li><li>Led the descriptive, demographic and communication-engagement analysis in Python and Power BI.</li><li>Co-built an XGBoost ranking model: the top 10% of ranked supporters captured 40.64% of converters (4.06x lift).</li><li>Presented findings and a randomised pilot design to the client. Data and slides stay with the client under NDA.</li></ul><h4>Photos</h4><div class="gal"><figure><img src="img/ph-wva-1.jpg" alt="Presenting our final recommendations to World Vision" loading="lazy"><figcaption>Presenting our final recommendations to World Vision</figcaption></figure><figure><img src="img/ph-wva-2.jpg" alt="With the MIS779 cohort and teaching staff" loading="lazy"><figcaption>With the MIS779 cohort and teaching staff</figcaption></figure></div></div></dialog><dialog class="dlg" id="d-org-alibaba"><div class="dhead"><button class="x" type="button" aria-label="Close">✕</button></div><div class="odl"><div class="ohead"><span class="ring sm full"><img src="img/logo-alibaba.png" alt="Alibaba Group logo"></span><div><h2>Key Account Manager, Commercial</h2><div class="omet">Alibaba Group (Daraz Bangladesh) · Oct 2023 to Feb 2025 · Dhaka, BD</div></div></div><h4>What I did</h4><ul><li>Key Account Manager (Aug 2024 to Feb 2025) and Key Account Executive (Oct 2023 to Aug 2024).</li><li>Managed 40+ enterprise accounts using Power BI, Category 360 and MoM and WoW reporting.</li><li>Pricing, promotion and visibility strategies behind a 45% sales uplift, 25% sales growth, 15% GMV growth and a 20% recovery in underperforming accounts, including the 11.11 and Hero Seller campaigns.</li></ul><h4>Photos</h4><div class="gal"><figure><img src="img/ph-alibaba-1.jpg" alt="My first team at Daraz" loading="lazy"><figcaption>My first team at Daraz</figcaption></figure></div></div></dialog><dialog class="dlg" id="d-org-telenor"><div class="dhead"><button class="x" type="button" aria-label="Close">✕</button></div><div class="odl"><div class="ohead"><span class="ring sm"><img src="img/logo-telenor.png" alt="telenor logo"></span><div><h2>Sales and Distribution Intern</h2><div class="omet">Telenor (Grameenphone) · Mar to Jun 2023 · Dhaka, BD</div></div></div><h4>What I did</h4><ul><li>Market visits and competitor analysis to feed planning and retailer brand communication.</li><li>Drove sales of the newly launched Play Packs through POS and GPEC channels.</li></ul><h4>Photos</h4><div class="gal"><figure><img src="img/ph-telenor-1.jpg" alt="With my fellow interns" loading="lazy"><figcaption>With my fellow interns</figcaption></figure><figure><img src="img/ph-telenor-2.jpg" alt="Market visit with the CMO" loading="lazy"><figcaption>Market visit with the CMO</figcaption></figure><figure><img src="img/ph-telenor-3.jpg" alt="With the team" loading="lazy"><figcaption>With the team</figcaption></figure></div></div></dialog><dialog class="dlg" id="d-org-bup"><div class="dhead"><button class="x" type="button" aria-label="Close">✕</button></div><div class="odl"><div class="ohead"><span class="ring sm"><img src="img/logo-bup.png" alt="BUP logo"></span><div><h2>BBA in Marketing</h2><div class="omet">Bangladesh University of Professionals · 2019 to 2022 · Dhaka, BD</div></div></div><h4>What I did</h4><ul><li>Marketing major, Supply Chain Management minor, CGPA 3.30.</li><li>SAVSOL Connect 1st runner-up (2020) and Brandeister finalist (2022).</li></ul><h4>Photos</h4><div class="gal"><figure class="ph"><div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>Photo to add</span></div><figcaption>SAVSOL Connect, 1st runner-up</figcaption></figure><figure class="ph"><div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>Photo to add</span></div><figcaption>Brandeister finalists</figcaption></figure><figure class="ph"><div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>Photo to add</span></div><figcaption>Graduation</figcaption></figure></div></div></dialog>
+
+<script>
+{
+
+const $=id=>document.getElementById(id);
+$('dots').innerHTML=Array.from({length:100},(_,i)=>{const col=i%20,row=Math.floor(i/20);const order=col*5+row;return '<i class="'+(order<41?'on':'')+'" style="animation-delay:'+(order*12)+'ms"></i>'}).join('');
+const rows=(el,data,max,fmt,ref)=>{$(el).innerHTML=data.map(d=>'<div class="row"><span>'+d[0]+'</span><div class="tr"><div class="bar '+(d[2]||'')+'" style="width:'+(d[1]/max*100)+'%"></div>'+(ref!=null?'<div class="ref" style="left:'+(ref/max*100)+'%"></div>':'')+'</div><span class="v">'+fmt(d[1])+'</span></div>').join('')};
+const pct=v=>v.toFixed(1)+'%';
+rows('c-wva',[['Random calling',10],['Most recent donors',33.79],['XGBoost model',40.64,'red']],45,pct);
+rows('c-wva2',[['Without comms',27.85],['With comms',36.53,'hl']],45,pct);
+const seg=[['Champions',613,2237.43],['Loyal',702,1393.32],['Potential loyalists',728,886.47],['At risk',602,570.54],['Lost',215,284.25]];
+const nc=seg.reduce((a,s)=>a+s[1],0),rv=seg.reduce((a,s)=>a+s[1]*s[2],0);
+$('c-rfm').innerHTML=seg.map(s=>{const c=s[1]/nc*100,r=s[1]*s[2]/rv*100;return '<div class="row pair"><span>'+s[0]+'</span><div class="tr"><div class="bar" style="width:'+(c/45*100)+'%" title="Customers '+pct(c)+'"></div><div class="bar hl" style="width:'+(r/45*100)+'%" title="Revenue '+pct(r)+'"></div></div><span class="v" style="font-size:13px;line-height:1.2">'+c.toFixed(0)+'%<br><span style="color:var(--teal)">'+r.toFixed(0)+'%</span></span></div>'}).join('');
+rows('c-pp',[['Email',92,'hl'],['Partner referral',94,'hl'],['App push',99,'hl'],['Community',107],['SMS',125],['Social',159,'red']],170,v=>'$'+v,110);
+const ev=[['Ownership experience',.249,13.8],['Running-cost savings',.221,14.4],['Home charging',.203,13.7],['Petrol vs EV switching',.195,16.1],['Premium pricing',.166,15.6],['Chinese-made brands',.162,15.0],['Value for money',.149,11.5]];
+$('c-ev').innerHTML=ev.map(d=>'<div class="row" style="grid-template-columns:minmax(0,11em) minmax(0,1fr) 3em"><span>'+d[0]+' <span style="color:var(--mute);font-size:12px;white-space:nowrap">'+d[2]+'%</span></span><div class="tr"><div class="bar '+(d[0].startsWith('Petrol')?'red':d[1]>=.191?'hl':'')+'" style="width:'+(d[1]/.26*100)+'%"></div><div class="ref" style="left:'+(.191/.26*100)+'%"></div></div><span class="v">'+d[1].toFixed(3)+'</span></div>').join('')+'<p class="note">Teal: the most discussed topic. Black: above-average sentiment. Grey: barriers.</p>';
+const dl=[['Heating load (regression)','R²',[['MLP-1, 1 layer',577,.932,1],['MLP-2, 2 layers',3201,.923],['MLP-3, 4 layers',13057,.923],['MLP-4, + dropout',13057,.920],['Linear baseline',null,.915],['MLP-5, + RMSprop',13057,.911]]],
+['Recyclables (7 image classes)','Accuracy',[['CNN-5, batch norm',22.2e6,.692,1],['CNN-2, 2 blocks',23.9e6,.677],['CNN-4, 5×5 filters',19.1e6,.675],['CNN-3, 3 blocks',22.2e6,.673],['CNN-1, 1 block',50.5e6,.661]]],
+['7-day temperature forecast','R²',[['LSTM-1, 30-day window',19399,.527,1],['LSTM-2, 60-day window',19399,.522],['GRU-3, deep + dropout',94607,.519],['LSTM-3, deep + dropout',125107,.518],['GRU-2, 60-day window',14855,.515],['GRU-1, 30-day window',14855,.514]]]];
+const fp=n=>n==null?'n/a':n>=1e6?(n/1e6).toFixed(1)+'M':n.toLocaleString('en-AU');
+$('c-dl').innerHTML=dl.map(t=>'<table style="margin-bottom:14px"><thead><tr><th>'+t[0]+'</th><th class="n">Params</th><th class="n">'+t[1]+'</th></tr></thead><tbody>'+t[2].map(r=>'<tr class="'+(r[3]?'win':'')+'"><td>'+r[0]+'</td><td class="n">'+fp(r[1])+'</td><td class="n">'+r[2].toFixed(3)+'</td></tr>').join('')+'</tbody></table>').join('');
+rows('c-st',[['Resolved first call',3.90,'hl'],['Not resolved',1.63,'red'],['Fixed in ≤60 min',3.84,'hl'],['Took over 60 min',2.55,'red']],5,v=>v.toFixed(2));
+$('c-churn').innerHTML=[['Low',31,'#9a9a9a'],['Medium',40,'#0f8b8d'],['High',29,'#0e2a33']].map(d=>'<div style="flex:'+d[1]+';background:'+d[2]+'">'+d[0]+' '+d[1]+'%</div>').join('');
+for(const car of document.querySelectorAll('.car')){
+  const tr=car.querySelector('.track'),sl=[...tr.children],dots=car.querySelector('.dots'),pv=car.querySelector('.prev'),nx=car.querySelector('.next');
+  const per=()=>Math.max(1,Math.round(tr.clientWidth/(sl[0].getBoundingClientRect().width+20)));
+  const pages=()=>Math.max(1,sl.length-per()+1);
+  const idx=()=>Math.round(tr.scrollLeft/(sl[0].getBoundingClientRect().width+20));
+  const go=i=>{i=Math.max(0,Math.min(pages()-1,i));tr.scrollTo({left:sl[i].offsetLeft-sl[0].offsetLeft,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+  const upd=()=>{const n=pages(),i=Math.min(idx(),n-1);if(dots.children.length!==n)dots.innerHTML='<i></i>'.repeat(n);[...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));pv.disabled=i<=0;nx.disabled=i>=n-1};
+  pv.addEventListener('click',()=>go(idx()-1));nx.addEventListener('click',()=>go(idx()+1));
+  tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(idx()+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(idx()-1)}});
+  let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(upd,60)},{passive:true});
+  const ro=new ResizeObserver(upd);ro.observe(tr);upd();
+}
+for(const b of document.querySelectorAll('[data-open]'))b.addEventListener('click',()=>{const d=document.getElementById('d-'+b.dataset.open);if(d&&d.showModal){d.showModal();d.scrollTop=0}});
+for(const d of document.querySelectorAll('.dlg')){d.querySelector('.x').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()})}
+const bg=document.querySelector('.burger'),mn=document.querySelector('.menu');
+bg.addEventListener('click',()=>{const o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+for(const l of mn.querySelectorAll('a'))l.addEventListener('click',()=>{mn.classList.remove('open');bg.setAttribute('aria-expanded','false')});
+{
+const tr=document.querySelector('.itrack');
+if(tr){const sl=[...tr.children],dots=[...document.querySelectorAll('.idots i')];let cur=0,timer;
+const go=i=>{cur=(i+sl.length)%sl.length;tr.scrollTo({left:cur*tr.clientWidth})};
+const sync=()=>{cur=Math.round(tr.scrollLeft/tr.clientWidth);dots.forEach((d,k)=>d.classList.toggle('on',k===cur))};
+let st;tr.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(sync,60)},{passive:true});
+for(const b of tr.querySelectorAll('.ip'))b.addEventListener('click',()=>{go(cur-1);stop()});
+for(const b of tr.querySelectorAll('.in'))b.addEventListener('click',()=>{go(cur+1);stop()});
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const start=()=>{if(!reduce)timer=setInterval(()=>go(cur+1),7000)};const stop=()=>clearInterval(timer);
+tr.addEventListener('pointerenter',stop);tr.addEventListener('pointerleave',()=>{stop();start()});tr.addEventListener('touchstart',stop,{passive:true});
+document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea,.track,dialog'))return;const r=tr.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;if(e.key==='ArrowRight'){go(cur+1);stop()}if(e.key==='ArrowLeft'){go(cur-1);stop()}});
+const ro2=new ResizeObserver(()=>tr.scrollTo({left:cur*tr.clientWidth,behavior:'auto'}));ro2.observe(tr);start();}
+}
+
+}
+</script>
+</body>
+</html>
