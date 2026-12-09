@@ -348,6 +348,7 @@ button.card:hover .media img,.card:hover .media img{transform:scale(1.06);filter
 .wcharts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:24px}.wcharts figure{margin:0;background:#fff;border:1px solid #f3d3b0;border-top:4px solid #f3912d;border-radius:12px;padding:10px}.wcharts img{width:100%;height:auto;display:block}
 .org[data-open="org-wva"]{--acc:#f3912d}.org[data-open="org-wva"] .ring,#d-org-wva .ring{border:2px solid #f3912d}
 .nda{margin:24px 0 0;padding:14px 18px;border-left:4px solid #f3912d;background:#fff6ec;border-radius:0 10px 10px 0;color:#3a2a1a;font-size:15px;line-height:1.55}.wphoto{margin:24px 0 0}.wphoto img{width:100%;border-radius:12px;display:block}.wphoto figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.ucharts figure{border-color:#cfe6e6;border-top-color:#0f8b8d}
 </style>
 </head>
 <body>
@@ -488,7 +489,12 @@ button.card:hover .media img,.card:hover .media img{transform:scale(1.06);filter
         <p class="note">Revenue share = segment size × average spend, from the BigQuery segment summary.</p>
       </div>
     </div>
-  <p class="ghl"><a href="https://github.com/khandakerf1100/urbannest-rfm-bigquery" target="_blank" rel="noopener">See the SQL and report on GitHub →</a></p>
+  <div class="wcharts ucharts">
+      <figure><img src="img/rfm-segments.png" alt="Share of customers vs share of revenue by RFM segment" loading="lazy"></figure>
+      <figure><img src="img/loyalty-frequency.png" alt="Loyalty tiers: transactions per customer vs spend per transaction" loading="lazy"></figure>
+      <figure><img src="img/fulfilment-satisfaction.png" alt="Satisfaction by online fulfilment method" loading="lazy"></figure>
+    </div>
+    <p class="ghl"><a href="https://github.com/khandakerf1100/urbannest-rfm-bigquery" target="_blank" rel="noopener">See the SQL, charts and report on GitHub →</a></p>
   </article></dialog><dialog class="dlg" id="d-pulsepath"><div class="dhead"><button class="x" type="button" aria-label="Close">✕</button></div><article class="case">
     <div class="chead"><span class="pill">MIS784 Marketing Analytics</span><span class="pill">2026</span><span class="pill">Report lead, team of 3</span></div>
     <h2>PulsePath: campaigns got clicks, not care</h2>
